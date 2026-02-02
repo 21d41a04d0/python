@@ -1,0 +1,85 @@
+/* 1️⃣ Universal Selector */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* 2️⃣ Element Selector */
+body {
+  background-color: #f4f4f4;
+  text-align: center;
+  padding-top: 50px;
+}
+
+/* 3️⃣ ID Selector */
+#mainTitle {
+  color: #333;
+  animation: slideDown 2s ease-in-out;
+}
+
+/* 4️⃣ Class Selector */
+.container {
+  margin-top: 40px;
+}
+
+/* 5️⃣ Descendant Selector */
+.container .text {
+  font-size: 20px;
+  color: white;
+  background: #007bff;
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 8px;
+  animation: bounce 2s infinite;
+}
+
+/* 6️⃣ Child Selector */
+.container > .btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: green;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+/* 7️⃣ Attribute Selector */
+button[type="submit"] {
+  border-radius: 20px;
+}
+
+/* 8️⃣ Pseudo-class */
+.btn:hover {
+  transform: scale(1.2);
+  background: darkgreen;
+}
+
+/* 9️⃣ Pseudo-element */
+.text::first-letter {
+  font-size: 30px;
+  color: yellow;
+}
+
+/* 🔟 Group Selector */
+h1, p {
+  letter-spacing: 1px;
+}
+
+/* 🔁 Animations */
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
